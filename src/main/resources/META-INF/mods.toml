@@ -1,0 +1,62 @@
+modLoader="lowcodefml"
+loaderVersion="[47,48)"
+license="GPL-3.0-only"
+issueTrackerURL="https://github.com/ChIliOill/epicfight-goetyrevelation-fix/issues"
+
+[[mods]]
+modId="efgrfix"
+version="1.0.2"
+displayName="Epic Fight × GoetyRevelation Fix"
+displayURL="https://github.com/ChIliOill/epicfight-goetyrevelation-fix"
+authors="ChIliOil"
+credits='''
+Epic Fight: https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod
+Goety: Revelation: https://www.curseforge.com/minecraft/mc-mods/goety-revelation
+Goety: https://www.curseforge.com/minecraft/mc-mods/goety
+Curios API: https://www.curseforge.com/minecraft/mc-mods/curios
+EndingLibrary: https://www.curseforge.com/minecraft/mc-mods/endinglibrary
+MixinSquared by Bawnorton and LlamaLad7 (MIT): https://github.com/Bawnorton/MixinSquared
+'''
+description='''
+非公式の互換Mod。Epic Fight・GoetyRevelationの作者とは無関係です。
+Epic Fight 20.15.2 と GoetyRevelation を一緒に使うと起きるクラッシュと、防具・マントの描画の不具合を直します。
+
+Unofficial compatibility mod, not affiliated with the authors of Epic Fight or GoetyRevelation.
+Fixes the crash and the armor and cape rendering problems when using Epic Fight 20.15.2 with GoetyRevelation.
+'''
+
+[[dependencies.efgrfix]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.efgrfix]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.efgrfix]]
+modId="epicfight"
+mandatory=true
+versionRange="[20.15.2]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.efgrfix]]
+modId="goety_revelation"
+mandatory=true
+# GoetyRevelation 2.3.6 still reports itself as 2.3.5
+versionRange="[2.3.5,2.3.6]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.efgrfix]]
+modId="revelationfix"
+mandatory=true
+versionRange="[4.8,4.9]"
+ordering="AFTER"
+side="BOTH"
