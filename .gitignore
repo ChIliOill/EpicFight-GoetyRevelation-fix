@@ -1,0 +1,45 @@
+# Build output
+build/
+out/
+.gradle/
+*.class
+
+# Jars, including MixinSquared and any other mod (see README.md for what to download)
+*.jar
+*.jar.old
+*.jar.disabled
+
+# Run folders, logs, crash reports
+run/
+logs/
+crash-reports/
+*.log
+hs_err_pid*
+
+# Copies or decompiled sources of other mods
+mods/
+decompiled/
+deps/
+
+# IDE and editor settings
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.claude/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Personal files
+build.local.sh
+作業まとめ.md
+_old_do_not_publish/
+*.local.*
+.env
